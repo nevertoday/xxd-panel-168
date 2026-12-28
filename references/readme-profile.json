@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 168｜Reserved-white Layered Painted Field: brushes an irregular rectangle of colour onto wide near-white paper and lets the photo's most recognisable subject emerge as reserved paper white, a negative shape left unpainted rather than pasted on. The field is built from thin washes, broken layered strokes, half-dry scrubbing and a few darker accents, with brush marks and gaps visible; a few leaves, lines or dots break past its edge. Warm cream yellow, ochre, apricot and coral with small cool accents from the photo, and a few short words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-168 or asks for reserved-white, negative-shape or layered brushed colour-field painting from a photo.",
-  "short_description": "留纸白叠刷色场志：在白纸上刷一块层层叠叠的色场，主体是刷色时留出来的纸白",
+  "short_description": "毛边彩刷方块·负形画法·水彩小画片：在白纸上刷一块层层叠叠的色场，主体是刷色时留出来的纸白",
   "zh-CN": {
-    "name": "留纸白叠刷色场志",
+    "name": "毛边彩刷方块·负形画法·水彩小画片",
+    "old_name": "留纸白叠刷色场志",
+    "open": "一整张实景被拆散了，白纸中间只刷出一块带毛边的彩块。主角有的地方空出纸白，有的地方铺色块加勾线，并不照原图涂满。",
+    "points": [
+      {
+        "title": "三只大鸥撑出整片湖",
+        "text": "三只大鸥正张开翅膀，从湖边老人头顶和身侧掠过。远处的飞鸟缩成几道细撇。大小一拉开，薄薄一层暖黄纸面就把整片湖的纵深撑了出来。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "把水刷满，鹅就亮了",
+        "text": "逆光天鹅那张，水面和天鹅换了个深浅。黑剪影空着不涂，四周拿橙红和暖黄一层层刷满。不画边线，浓色自然把弯颈和翅羽挤出来，鹅身像在发光。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "提示词里的「让出来」，管主角怎么出现。刷底色时绕开主体，靠周围颜料衬出纸白。自己写时，写明主体由纸白让出来，再让局部穿出框边。",
+    "trick_prompt": "白纸中央干刷毛边彩色方框，铺底时留纸白让出主体，靠周围叠刷色块衬出轮廓，局部穿出框边，角落配小字。",
+    "when": "轮廓利落的照片：逆光的飞鸟、单辆车、雪山下的小店，或蓝天里一朵云。",
     "tagline": "在白纸上层层刷出一块暖色色场，照片主角是刷色时特意留下的那片纸白。",
     "look": "大片近白纸面中间，用宽松笔触刷出一块不规则的矩形色场：先薄铺浅色，再碎碎地叠刷、半干擦刷，最后局部加深，笔刷方向、纸纹透底和没盖满的缺口都留着。照片里最好认的主体不是贴上去的，而是刷色时留出来的纸白负形，再用少量色块和自由线描点出关键结构。几片叶子、几根线或几个色点会越出矩形边界。颜色以奶油黄、黄赭、杏橙、珊瑚橙、暖红为主，夹一点照片里的蓝、青、绿或粉作跳色，少量短标题落在纸白或色场边缘。",
     "traits": [
