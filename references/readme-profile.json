@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 168｜Reserved-white Layered Painted Field: brushes an irregular rectangle of colour onto wide near-white paper and lets the photo's most recognisable subject emerge as reserved paper white, a negative shape left unpainted rather than pasted on. The field is built from thin washes, broken layered strokes, half-dry scrubbing and a few darker accents, with brush marks and gaps visible; a few leaves, lines or dots break past its edge. Warm cream yellow, ochre, apricot and coral with small cool accents from the photo, and a few short words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-168 or asks for reserved-white, negative-shape or layered brushed colour-field painting from a photo.",
+  "skill_description": "XXD Panel 168｜Ragged Brush Square · Negative Painting · Watercolour Card: brushes an irregular rectangle of colour onto wide near-white paper and lets the photo's most recognisable subject emerge as reserved paper white, a negative shape left unpainted rather than pasted on. The field is built from thin washes, broken layered strokes, half-dry scrubbing and a few darker accents, with brush marks and gaps visible; a few leaves, lines or dots break past its edge. Warm cream yellow, ochre, apricot and coral with small cool accents from the photo, and a few short words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-168 or asks for reserved-white, negative-shape or layered brushed colour-field painting from a photo. Formerly Reserved-white Layered Painted Field.",
   "short_description": "毛边彩刷方块·负形画法·水彩小画片：在白纸上刷一块层层叠叠的色场，主体是刷色时留出来的纸白",
   "zh-CN": {
     "name": "毛边彩刷方块·负形画法·水彩小画片",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Reserved-white Layered Painted Field",
+    "name": "Ragged Brush Square · Negative Painting · Watercolour Card",
+    "old_name": "Reserved-white Layered Painted Field",
+    "open": "A whole real-life scene has been broken apart. In the middle of the white paper, there's just one colour patch with ragged edges. Parts of the subject are left as bare paper; elsewhere, colour blocks and a few drawn lines do the work. The subject isn't filled in to match the original.",
+    "points": [
+      {
+        "title": "Three gulls open up the lake",
+        "text": "Three large gulls sweep past above and beside an older person by the lake, wings spread. The birds in the distance shrink to a few fine strokes. The contrast in scale lets a thin wash of warm yellow open up the lake's depth.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "Brush in the water, and the swan glows",
+        "text": "In the backlit swan image, the water and the swan swap light and dark. The swan-shaped silhouette is left as bare paper; around it, orange-red and warm yellow build up in layer after layer. With no outline, the rich colour naturally brings out the curved neck and wing feathers, making the swan seem to glow.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "In the prompt, “leave the subject unpainted” shapes how the subject appears. As you brush in the ground colour, work around the subject so the surrounding paint sets off the white paper. In your own prompt, say that the subject is revealed by leaving the paper white, then let parts of it break past the frame.",
+    "trick_prompt": "A ragged-edged coloured square brushed in the centre of white paper; leave the paper white for the subject as you brush in the ground colour, use layered colour blocks around it to bring out its outline, let parts break out of the frame, add small lettering in a corner.",
+    "when": "Photos with clear outlines: backlit birds, a single car, a little shop beneath a snowy mountain, or one cloud in a blue sky.",
     "tagline": "Brushes a layered warm colour field onto white paper, and the star of your photo is the white left unpainted.",
     "look": "In the middle of a wide near-white sheet, loose strokes build an irregular rectangle of colour: thin pale washes first, then broken layered strokes, half-dry scrubbing and a few darker accents, leaving brush direction, paper show-through and unpainted gaps visible. The most recognisable subject is not pasted on; it is the paper white reserved while painting the field, with a few colour patches and free lines to mark its key structure. A few leaves, lines or dots cross over the rectangle's edge. Cream yellow, ochre, apricot, coral and warm red lead, with small touches of the photo's blue, teal, green or pink, and a few short titles sit in the white or along the field's edge.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "紙白を残す重ね刷毛の色面",
-    "tagline": "白い紙に暖色の色面を重ねて刷き、写真の主役はそのとき塗り残した紙の白になります。",
+    "name": "毛羽立つ色の四角・白抜き・水彩カード",
+    "old_name": "紙白を残す重ね刷毛の色面",
+    "open": "実景を1枚まるごと描くのではなく、要素をばらして、白い紙の中央に縁がかすれた色の四角をひとつ塗ります。主役は、紙の白を残す部分と、色面に線を添える部分に分け、元の写真どおりに塗りつぶしません。",
+    "points": [
+      {
+        "title": "3羽のカモメが湖を広げる",
+        "text": "湖畔の絵では、3羽の大きなカモメが翼を広げ、湖畔の人の頭上や脇をかすめて飛んでいます。遠くの鳥は細い線を数本引いたように小さく描かれています。大きさに差をつけることで、薄い暖色の紙の上に、湖の奥行きが広がります。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "水を塗りつぶすと、白鳥が浮かぶ",
+        "text": "逆光の白鳥の絵では、水面と白鳥の明暗を入れ替えています。黒いシルエットは塗らずに紙の白を残し、まわりをオレンジがかった赤や暖かな黄色で何層も塗ります。輪郭線を描かなくても、濃い色が首の曲線や翼の羽を自然に浮かび上がらせ、白鳥の体が光って見えます。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "プロンプトの「描かずに浮かび上がらせる」は、主役の見せ方を決める言葉です。下地を塗るときに主役の形を避け、そのまわりの絵の具で紙の白を際立たせます。自分で書くなら、主役を紙の白で描き出し、一部を枠の外へはみ出させると明記します。",
+    "trick_prompt": "白い紙の中央に、縁がかすれた色の四角い色面をドライブラシで描く。下地を塗るときは主役の形を避け、紙の白を残す。まわりに色面を重ねて輪郭を浮かび上がらせ、一部を枠の外へはみ出させる。隅に小さな文字を添える。",
+    "when": "輪郭がはっきりした写真に向いています。逆光の鳥、車が1台だけ写った写真、雪山のふもとの小さな店、青空に浮かぶ雲1つなどです。",
+    "tagline": "白い紙に暖色の色面を何層も刷り重ね、あえて残した紙の白を画面の主役にします。",
     "look": "広い白に近い紙の中央に、ゆるい筆致で不揃いな長方形の色面を刷きます。まず淡く薄く敷き、次に細かく重ね刷きし、半乾きの筆でこすり、最後に部分的に濃くします。筆の向き、紙の透け、塗り残しの隙間はそのまま残ります。写真でいちばん目立つ主役は後から貼るのではなく、色面を塗るときに残した紙の白の形で、少しの色面と自由な線で要の構造だけを示します。葉や線、色の点がいくつか長方形の縁を越えて外へ出ます。色はクリームイエロー、黄土、杏色、珊瑚色、暖かい赤が中心で、写真の青、青緑、緑、ピンクを少し差し、短いタイトルが紙の白か色面の縁に入ります。",
     "traits": [
-      "塗り残しの紙白",
-      "重ね刷きの色面",
-      "半乾きのこすり",
-      "縁を越える要素",
-      "広い紙の白"
+      "紙の白を残したネガティブスペース",
+      "色面を重ね塗り",
+      "半乾きのかすれ塗り",
+      "部分的にはみ出す色",
+      "広く残した紙の白"
     ],
     "good": [
       "輪郭がはっきりし、塗り残しで表しやすい主役：鳥、木、人のシルエット、花瓶",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "종이 흰색을 남긴 겹붓질 색면",
-    "tagline": "흰 종이에 따뜻한 색면을 겹겹이 칠하고, 사진 속 주인공은 칠할 때 남겨 둔 종이의 흰 부분이 됩니다.",
+    "name": "거친 사각 색면 · 네거티브 스페이스 기법 · 수채화 카드",
+    "old_name": "종이 흰색을 남긴 겹붓질 색면",
+    "open": "실제 풍경 한 장을 조각조각 나누고, 흰 종이 한가운데에는 가장자리가 거친 색면 하나만 칠했어요. 주인공의 일부는 종이 흰색으로 남겨 두고, 다른 부분에는 색면을 깔고 선을 더했어요. 원본처럼 빈틈없이 칠하지 않았어요.",
+    "points": [
+      {
+        "title": "큰 갈매기 세 마리가 호수의 깊이를 펼쳐요",
+        "text": "호숫가 노인 곁을 나는 갈매기 그림에는 큰 갈매기 세 마리가 날개를 펴고 머리 위와 옆을 스쳐 지나가요. 멀리 있는 새들은 가느다란 획 몇 개로 줄였어요. 크기 차이를 크게 두니, 옅은 따뜻한 노란색 종이 바탕만으로도 호수의 깊이감이 한눈에 살아나요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "물을 가득 칠하니 백조가 빛나요",
+        "text": "역광을 받은 백조 그림에서는 물과 백조의 명암을 뒤집었어요. 검은 실루엣이 될 자리는 칠하지 않고 비워 두고, 주변을 주황빛과 따뜻한 노란색으로 겹겹이 채웠어요. 윤곽선을 그리지 않아도 짙은 색이 목의 곡선과 날개 깃을 자연스럽게 드러내고, 백조의 몸이 빛나는 듯해요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "프롬프트의 '비워 내기'는 주인공이 나타나는 방식을 정해요. 바탕색을 칠할 때 주인공 자리는 피해 가면, 주변의 물감이 종이의 흰 부분을 살려 줘요. 직접 쓸 때는 주인공을 종이의 흰색으로 남기고, 일부는 프레임 밖으로 나오게 한다고 적어 보세요.",
+    "trick_prompt": "흰 종이 중앙에 가장자리가 거친 컬러 사각형을 드라이 브러시로 칠하고, 바탕을 칠할 때 주인공 자리는 종이의 흰색으로 비워 두기, 주변에 색면을 겹쳐 칠해 윤곽을 드러내기, 일부는 프레임 밖으로 나오기, 모서리에 작은 글씨",
+    "when": "윤곽이 또렷한 사진에 잘 맞아요. 역광을 받은 새, 자동차 한 대, 설산 아래 작은 가게, 파란 하늘의 구름 한 점 같은 장면이에요.",
+    "tagline": "흰 종이에 따뜻한 색면을 여러 겹 붓질하고, 일부러 남겨 둔 종이의 흰 부분이 사진의 주인공이 돼요.",
     "look": "넓은 흰 종이 가운데에 느슨한 붓질로 불규칙한 사각 색면을 칠합니다. 먼저 옅게 깔고, 잘게 겹쳐 칠하고, 반쯤 마른 붓으로 문지른 뒤, 마지막으로 군데군데 진하게 합니다. 붓 방향, 비치는 종이, 덜 칠한 틈은 그대로 남깁니다. 사진에서 가장 알아보기 쉬운 주인공은 나중에 붙이는 것이 아니라 색면을 칠할 때 남겨 둔 종이의 흰 형태이고, 몇 개의 색면과 자유로운 선으로 핵심 구조만 짚습니다. 잎이나 선, 색점 몇 개가 사각형 경계를 넘어 밖으로 나옵니다. 색은 크림 노랑, 황토, 살구, 산호, 따뜻한 빨강이 중심이고 사진 속 파랑, 청록, 초록, 분홍을 조금 섞으며, 짧은 제목이 종이의 흰 곳이나 색면 가장자리에 놓입니다.",
     "traits": [
-      "남겨 둔 종이 흰색",
-      "겹붓질 색면",
-      "반건조 문지르기",
-      "경계 넘기",
-      "넓은 종이 여백"
+      "종이의 흰 부분을 남긴 여백",
+      "붓질을 겹쳐 만든 색면",
+      "붓을 반쯤 말려 쓸어 칠하기",
+      "일부 경계를 넘는 채색",
+      "넓게 남긴 종이의 흰 부분"
     ],
     "good": [
       "윤곽이 분명해 남김 형태로 표현하기 좋은 주인공: 새, 나무, 사람 실루엣, 꽃병",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "حقل مرسوم بطبقات مع حفظ بياض الورق",
-    "tagline": "يرسم بالفرشاة حقلاً لونياً دافئاً بطبقات على ورق أبيض، ويكون بطل صورتك هو البياض الذي تُرك بلا لون.",
+    "name": "مربع لوني خشن الحواف · رسم بالمساحة السلبية · بطاقة بألوان مائية",
+    "old_name": "حقل مرسوم بطبقات مع حفظ بياض الورق",
+    "open": "تُفكَّك صورة كاملة لمشهد واقعي، ولا يظهر في وسط الورق الأبيض سوى رقعة لونية واحدة بحواف خشنة. تترك بعض أجزاء العنصر الرئيسي بياض الورق، بينما تُلوَّن أجزاء أخرى وتُحدَّد بخطوط؛ فلا تُملأ الصورة كلها كما في الأصل.",
+    "points": [
+      {
+        "title": "ثلاثة نوارس كبيرة",
+        "text": "في صورة النوارس الثلاثة الكبيرة، تمرّ النوارس بأجنحتها المفرودة فوق رأس الشخص المسن وبمحاذاة جانبه. أما الطيور البعيدة فتبدو كشرطات رفيعة قليلة. هذا التفاوت في الأحجام يجعل طبقة الورق الصفراء الدافئة الرقيقة تُبرز الامتداد العميق للبحيرة كلها.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "حين يمتلئ الماء باللون، تضيء البجعة",
+        "text": "في صورة البجعة أمام الضوء، يتبادل سطح الماء والبجعة درجتي الفاتح والداكن. تُترك مساحة البجعة بلا طلاء، وتُملأ المساحات حولها بطبقات من البرتقالي المحمر والأصفر الدافئ. ومن دون رسم خطوط للحواف، تُبرز الألوان الكثيفة العنق المنحني وريش الجناح، فيبدو جسم البجعة مضيئاً.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "في الموجّه، عبارة «ترك بياض الورق» تتحكم في طريقة ظهور العنصر الرئيسي. عند وضع اللون الأساسي، تجنّب مكان العنصر الرئيسي واتركه بلا طلاء، فتُبرز الألوان المحيطة بياض الورق. وعند كتابة موجّهك، اذكر أن العنصر الرئيسي يتكوّن من بياض الورق، ثم اجعل جزءاً منه يتجاوز حافة الإطار.",
+    "trick_prompt": "مساحة لونية مربعة بحواف خشنة في وسط ورق أبيض، مرسومة بفرشاة شبه جافة؛ اترك بياض الورق ليُظهر العنصر الرئيسي عند وضع اللون الأساسي، وأبرز محيطه بطبقات من مساحات لونية متراكبة حوله، واجعل جزءاً منه يتجاوز حافة الإطار، مع كتابة صغيرة في الزاوية.",
+    "when": "صور ذات محيط واضح: طيور محلّقة أمام الضوء، سيارة واحدة، متجر صغير تحت جبل ثلجي، أو غيمة واحدة في سماء زرقاء.",
+    "tagline": "يحوّل بياض الورق إلى بطل الصورة، عبر طبقات من الألوان الدافئة تُفرَش عليه.",
     "look": "في وسط ورقة واسعة قريبة من البياض تبني ضربات فرشاة حرة مستطيلاً لونياً غير منتظم: غسلات فاتحة رقيقة أولاً، ثم ضربات متكسرة متراكبة، ثم فرك بفرشاة نصف جافة، ثم لمسات أغمق قليلة، مع إبقاء اتجاه الفرشاة وظهور الورق والفجوات غير الملوّنة واضحة. لا يُلصق العنصر الأوضح فوق الحقل، بل هو بياض الورق المحفوظ أثناء التلوين، مع بقع لونية قليلة وخطوط حرة تشير إلى بنيته الأساسية. تعبر بعض الأوراق أو الخطوط أو النقاط حافة المستطيل. تتصدر الألوانَ درجاتُ الأصفر الكريمي والمغرة والمشمشي والمرجاني والأحمر الدافئ، مع لمسات صغيرة من أزرق الصورة أو فيروزيها أو أخضرها أو ورديها، وتقع عناوين قصيرة قليلة في البياض أو على حافة الحقل.",
     "traits": [
-      "أشكال من بياض محفوظ",
-      "حقل بضربات متراكبة",
-      "فرك بفرشاة نصف جافة",
-      "تجاوز الحافة",
-      "بياض ورق واسع"
+      "فراغات من بياض الورق",
+      "طبقات لونية تُفرَش",
+      "تمرير فرشاة شبه جافة",
+      "تجاوز الحدود في مواضع",
+      "مساحات واسعة من بياض الورق"
     ],
     "good": [
       "عناصر واضحة الحدود تصلح أشكالاً سالبة: طائر، شجرة، ظل شخص، مزهرية",

@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 168"
   short_description: "毛边彩刷方块·负形画法·水彩小画片：在白纸上刷一块层层叠叠的色场，主体是刷色时留出来的纸白"
-  default_prompt: "Use $xxd-panel-168 to turn my photo into Reserved-white Layered Painted Field artwork."
+  default_prompt: "Use $xxd-panel-168 to turn my photo into Ragged Brush Square artwork."

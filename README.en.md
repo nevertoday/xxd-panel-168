@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 168｜Reserved-white Layered Painted Field
+# XXD Panel 168｜Ragged Brush Square · Negative Painting · Watercolour Card
 
 **Brushes a layered warm colour field onto white paper, and the star of your photo is the white left unpainted.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A whole real-life scene has been broken apart. In the middle of the white paper, there's just one colour patch with ragged edges. Parts of the subject are left as bare paper; elsewhere, colour blocks and a few drawn lines do the work. The subject isn't filled in to match the original.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Three gulls open up the lake"><br><strong>Three gulls open up the lake</strong><br>Three large gulls sweep past above and beside an older person by the lake, wings spread. The birds in the distance shrink to a few fine strokes. The contrast in scale lets a thin wash of warm yellow open up the lake's depth.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Brush in the water, and the swan glows"><br><strong>Brush in the water, and the swan glows</strong><br>In the backlit swan image, the water and the swan swap light and dark. The swan-shaped silhouette is left as bare paper; around it, orange-red and warm yellow build up in layer after layer. With no outline, the rich colour naturally brings out the curved neck and wing feathers, making the swan seem to glow.</td>
+  </tr>
+</table>
+
+**Steal this trick:** In the prompt, “leave the subject unpainted” shapes how the subject appears. As you brush in the ground colour, work around the subject so the surrounding paint sets off the white paper. In your own prompt, say that the subject is revealed by leaving the paper white, then let parts of it break past the frame.
+
+Copy this line:
+
+> A ragged-edged coloured square brushed in the centre of white paper; leave the paper white for the subject as you brush in the ground colour, use layered colour blocks around it to bring out its outline, let parts break out of the frame, add small lettering in a corner.
+
+**When to use it:** Photos with clear outlines: backlit birds, a single car, a little shop beneath a snowy mountain, or one cloud in a blue sky.
+
+**Formerly:** Reserved-white Layered Painted Field<br>**Keywords:** Reserved white shapes · Layered brushed field · Half-dry scrubbing · Breaking the edge · Wide paper white
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 168 prompt.
 
-- **What it looks like:** In the middle of a wide near-white sheet, loose strokes build an irregular rectangle of colour: thin pale washes first, then broken layered strokes, half-dry scrubbing and a few darker accents, leaving brush direction, paper show-through and unpainted gaps visible. The most recognisable subject is not pasted on; it is the paper white reserved while painting the field, with a few colour patches and free lines to mark its key structure. A few leaves, lines or dots cross over the rectangle's edge. Cream yellow, ochre, apricot, coral and warm red lead, with small touches of the photo's blue, teal, green or pink, and a few short titles sit in the white or along the field's edge.
-- **Keywords:** Reserved white shapes · Layered brushed field · Half-dry scrubbing · Breaking the edge · Wide paper white
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
